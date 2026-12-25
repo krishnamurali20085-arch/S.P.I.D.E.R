@@ -1,0 +1,34 @@
+# S.P.I.D.E.R. v0.1.0 — Python dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# All packages are free and open-source.
+# Minimum Python version: 3.10
+# ─────────────────────────────────────────────────────────
+
+# ── Core (Phase 1 — required) ─────────────────────────────
+requests>=2.31.0          # HTTP client used by the Ollama integration
+
+# ── Numerical / ML (Phase 3 — Neural Lab) ────────────────
+numpy>=1.26.0             # Numerical computation for neural_lab
+
+# ── Optional: local LLM via Ollama Python SDK ─────────────
+# ollama>=0.1.8           # Uncomment if you prefer the official SDK
+                          # Phase 1 uses the raw REST API (requests only)
+
+# ── Optional: vector memory / semantic search (Phase 4) ───
+# chromadb>=0.4.0         # Lightweight vector store (CPU-friendly)
+# sentence-transformers>=2.2.2  # Embedding models for semantic search
+
+# ── Optional: speech recognition (Phase 6) ────────────────
+# openai-whisper>=20231117  # Runs fully locally on CPU
+
+# ── Optional: text-to-speech (Phase 6) ────────────────────
+# piper-tts>=1.2.0        # Local neural TTS — CPU-compatible
+
+# ── Optional: desktop GUI (Phase 6) ───────────────────────
+# PyQt6>=6.6.0            # or: tkinter (stdlib), customtkinter>=5.2.0
+
+# ── Development / testing ─────────────────────────────────
+# pytest>=7.4.0           # Uncomment when adding a formal test suite
